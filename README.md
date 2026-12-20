@@ -137,6 +137,7 @@ Business intelligence project analyzing AI adoption trends across industries to 
 <p align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Babji167&theme=github-dark&hide_border=true"/>
+[![Babji's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Babji167&theme=github-compact)](https://github.com/Babji167)
 
 </p>
 
