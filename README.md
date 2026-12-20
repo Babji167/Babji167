@@ -132,6 +132,12 @@ Business intelligence project analyzing AI adoption trends across industries to 
 
 ---
 
+## 📊 GitHub Activity Graph
+
+[![Babji's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Babji167&theme=github-compact)](https://github.com/Babji167)
+
+---
+
 # 📈 Contribution Graph
 
 <p align="center">
